@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  background: #111827;
+  color: #f8fafc;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.game-shell {
+  width: min(100vw - 32px, 1040px);
+}
+
+.hud,
+.controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.hud > div,
+.controls span {
+  min-width: 0;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background: #1f2937;
+}
+
+.hud > div {
+  flex: 1;
+  padding: 12px 14px;
+}
+
+.label {
+  margin: 0 0 4px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.value {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  border: 2px solid #475569;
+  border-radius: 8px;
+  background: #0f172a;
+}
+
+.controls {
+  flex-wrap: wrap;
+}
+
+.controls span {
+  flex: 1 1 190px;
+  padding: 10px 12px;
+  color: #cbd5e1;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .hud {
+    flex-direction: column;
+  }
+}
