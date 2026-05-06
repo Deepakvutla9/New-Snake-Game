@@ -2,6 +2,8 @@
 
 A beginner-friendly local browser game where you steer a worm around a large arena, eat food, grow longer, and avoid walls and AI worms.
 
+Live site: https://deepakvutla9.github.io/New-Snake-Game/
+
 ## How to Play Locally
 
 Open `index.html` in your browser.
